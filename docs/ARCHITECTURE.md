@@ -130,7 +130,7 @@ Adding a new step later = write `async def _run_xxx(ctx)` and add it to `STEPS`.
 
 ---
 
-## 9. Known limits (be honest in the viva)
+## 9. Known limits 
 
 * Bounding boxes come from a general multimodal LLM, not a dedicated detector: good enough for review, not for measurements.
 * Video is sent whole to Gemini (max upload 15 MB); long CCTV needs frame sampling first.
