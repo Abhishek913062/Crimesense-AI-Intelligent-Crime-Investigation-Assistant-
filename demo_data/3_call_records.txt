@@ -1,0 +1,16 @@
+CALL DETAIL RECORDS (CDR) + TOWER LOCATION - obtained from telecom provider, 12 Oct 2026
+
+SUBSCRIBER 1: Raju Patil, mobile 98XXXXXX21
+Date/Time         Type        Other number            Duration  Tower location
+10-10-2026 20:05  Outgoing    Mohan Patil             1 min     Nashik Road, Nashik
+10-10-2026 23:12  Incoming    Vikram Rao (98XXXXXX54) 4 min     Nashik Road, Nashik
+10-10-2026 23:48  -           data session            -         Igatpuri (on Nashik-Pune route)
+11-10-2026 00:57  Incoming    Vikram Rao (98XXXXXX54) 2 min     Talegaon, Pune district
+11-10-2026 01:33  Outgoing    Vikram Rao (98XXXXXX54) 20 sec    MG Road, Pune
+11-10-2026 02:24  Incoming    Vikram Rao (98XXXXXX54) 1 min     Camp, Pune
+11-10-2026 09:40  Outgoing    Mohan Patil             3 min     Camp, Pune
+
+SUBSCRIBER 2: Vikram Rao, mobile 98XXXXXX54 (night guard, Sharma Jewellers)
+Total calls between Vikram Rao and Raju Patil from 1 Sep to 10 Oct 2026: 37 calls.
+
+Note: Nashik to Pune MG Road is about 210 km, roughly 4 hours by road.

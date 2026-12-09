@@ -1,0 +1,21 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic-settings>=2.6
+pymongo>=4.10
+neo4j>=5.26
+google-genai>=1.0
+openai>=1.60          # used for Grok (OpenAI-compatible API)
+
+# Phase 2: auth
+bcrypt>=4.2
+PyJWT>=2.9
+email-validator>=2.2
+
+# Evidence uploads, legal RAG, multi-agent AI
+python-multipart>=0.0.20
+chromadb>=1.0
+pypdf>=5.0
+langgraph>=0.4
+
+# v2: evidence pipeline (photo EXIF metadata)
+pillow>=11.0

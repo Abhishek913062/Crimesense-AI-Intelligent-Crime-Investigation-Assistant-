@@ -1,0 +1,33 @@
+# Local databases for CrimeSense AI.
+# Start with:  docker compose --env-file backend/.env up -d
+# (--env-file lets Compose read NEO4J_PASSWORD from backend/.env).
+# Use the same flag for every compose command: ps, down, logs...
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: crimesense-mongo
+    restart: unless-stopped
+    ports:
+      # Host port 27018 (27017 is used by the locally installed MongoDB service).
+      # Only reachable from this PC.
+      - "127.0.0.1:27018:27017"
+    volumes:
+      - mongo_data:/data/db         # keeps data after restarts
+
+  neo4j:
+    image: neo4j:5-community
+    container_name: crimesense-neo4j
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7474:7474"     # Neo4j Browser (web UI)
+      - "127.0.0.1:7687:7687"     # Bolt protocol (used by the backend)
+    environment:
+      # Fails loudly if NEO4J_PASSWORD is missing (must be 8+ characters)
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?Set NEO4J_PASSWORD in backend/.env and use --env-file backend/.env}
+    volumes:
+      - neo4j_data:/data
+
+volumes:
+  mongo_data:
+  neo4j_data:

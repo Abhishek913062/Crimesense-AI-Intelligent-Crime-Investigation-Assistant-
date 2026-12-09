@@ -1,0 +1,27 @@
+FORENSIC SCENE REPORT - Case: Sharma Jewellers burglary
+Forensic expert: Dr. Kavita Deshmukh, Regional Forensic Science Laboratory, Pune
+Scene visited: 11 Oct 2026, 08:30 to 11:00
+
+1. POINT OF ENTRY
+   Rear window (ground floor, 90 cm x 60 cm). Glass broken from OUTSIDE (most glass fragments inside the shop).
+   Window latch forced with a flat tool about 2 cm wide (screwdriver or small crowbar). Tool not found.
+
+2. FINGERPRINTS
+   Two partial fingerprints lifted from the inner window frame.
+   Print A: 9-point match with ex-employee Raju Patil (prints on file from staff verification, 2025).
+            Note: 12 points are normally preferred; treat as a strong but not final match.
+   Print B: unidentified, sent to AFIS database.
+
+3. FOOTWEAR
+   Muddy shoe print inside, near the display counter. Sports shoe, size UK 9, zig-zag sole pattern.
+
+4. BIOLOGICAL TRACES
+   Small blood drops on broken glass edge. Sample sealed (Exhibit F-3) and sent for DNA analysis.
+   Result expected in 10-14 days.
+
+5. ALARM AND DISPLAY
+   Burglar alarm did not ring. Backup battery found disconnected - this fault was known only to shop staff.
+   Display counter 2 opened WITHOUT force: a key was used. Only the owner and the night guard hold this key.
+
+6. MISSING ITEMS (as per owner)
+   14 gold chains, 6 gold rings, 1 diamond pendant. Estimated value Rs 4,20,000.
